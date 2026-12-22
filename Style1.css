@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*body*/
+body{
+    background: rgba(0, 0, 0, 0.7) url('B1.jpg') center  center fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: darken;
+    background-position: center;
+}
+
+/*container*/
+.container{
+    color: bisque;
+    text-decoration: none;
+    padding: 4px;
+}
+
+/*navbar*/
+.navbar ul li{
+    display: inline-block;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+/*navbar*/
+.navbar ul li a{
+    text-decoration: none;
+    color: bisque;
+    padding: 4px;
+    transition: 0.5s;
+}
+
+/*navbar*/
+.navbar ul li a:hover{
+    box-shadow: 0 3px 50px green inset,0 3px 50px green inset,0 3px 50px green inset,0 3px 50px green inset;
+}
+
+/*content*/
+.content{
+    text-align: left;
+    margin-top: 10%;
+    margin-left: 10%;
+    margin-right: 40%;
+    padding: 40px;
+    border: 5px solid rgb(68, 106, 68);
+    color: bisque;
+}
+
+/*pic*/
+.pic{
+    float: right;
+    width: 30%;
+    margin-bottom: 5px;
+    height: 100%;
+}
